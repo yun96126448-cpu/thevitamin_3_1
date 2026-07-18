@@ -1,0 +1,495 @@
+
+> thevitamin_3@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://112.168.15.233:3000
+✓ Ready in 1244ms
+
+[browser] ClientFetchError: Unexpected token '<', "<!DOCTYPE "... is not valid JSON. Read more at https://errors.authjs.dev#autherror
+    at fetchData (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_0pnf834._.js:10289:22)
+    at async getSession (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_0pnf834._.js:10456:21)
+    at async SessionProvider.useEffect [as _getSession] (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_0pnf834._.js:10599:51) (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_0pnf834._.js:10289:16)
+[browser] ClientFetchError: Unexpected token '<', "<!DOCTYPE "... is not valid JSON. Read more at https://errors.authjs.dev#autherror
+    at fetchData (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_0pnf834._.js:10289:22)
+    at async getSession (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_0pnf834._.js:10456:21)
+    at async SessionProvider.useEffect [as _getSession] (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_0pnf834._.js:10599:51) (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_0pnf834._.js:10289:16)
+[browser] Uncaught Error: Internal Next.js error: Router action dispatched before initialization.
+    at dispatchAppRouterAction (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:916:37)
+    at <unknown> (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:11800:61)
+    at startTransition (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_compiled_0rpq4pf._.js:1279:31)
+    at Object.hmrRefresh (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:11799:40)
+    at <unknown> (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13967:64)
+    at startTransition (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_compiled_0rpq4pf._.js:1279:31)
+    at processMessage (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13966:44)
+    at WebSocket.handleMessage (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13335:52)
+[browser] Uncaught Error: Internal Next.js error: Router action dispatched before initialization.
+    at dispatchAppRouterAction (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:916:37)
+    at <unknown> (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:11800:61)
+    at startTransition (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_compiled_0rpq4pf._.js:1279:31)
+    at Object.hmrRefresh (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:11799:40)
+    at <unknown> (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13967:64)
+    at startTransition (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_compiled_0rpq4pf._.js:1279:31)
+    at processMessage (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13966:44)
+    at WebSocket.handleMessage (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13335:52)
+[browser] Uncaught Error: Internal Next.js error: Router action dispatched before initialization.
+    at dispatchAppRouterAction (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:916:37)
+    at <unknown> (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:11800:61)
+    at startTransition (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_compiled_0rpq4pf._.js:1279:31)
+    at Object.hmrRefresh (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:11799:40)
+    at <unknown> (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13967:64)
+    at startTransition (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_compiled_0rpq4pf._.js:1279:31)
+    at processMessage (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13966:44)
+    at WebSocket.handleMessage (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13335:52)
+[browser] Uncaught Error: Internal Next.js error: Router action dispatched before initialization.
+    at dispatchAppRouterAction (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:916:37)
+    at <unknown> (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:11800:61)
+    at startTransition (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_compiled_0rpq4pf._.js:1279:31)
+    at Object.hmrRefresh (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:11799:40)
+    at <unknown> (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13967:64)
+    at startTransition (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_compiled_0rpq4pf._.js:1279:31)
+    at processMessage (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13966:44)
+    at WebSocket.handleMessage (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13335:52)
+[browser] Uncaught Error: Internal Next.js error: Router action dispatched before initialization.
+    at dispatchAppRouterAction (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:916:37)
+    at <unknown> (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:11800:61)
+    at startTransition (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_compiled_0rpq4pf._.js:1279:31)
+    at Object.hmrRefresh (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:11799:40)
+    at <unknown> (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13967:64)
+    at startTransition (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_compiled_0rpq4pf._.js:1279:31)
+    at processMessage (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13966:44)
+    at WebSocket.handleMessage (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13335:52)
+[browser] Uncaught Error: Internal Next.js error: Router action dispatched before initialization.
+    at dispatchAppRouterAction (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:916:37)
+    at <unknown> (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:11800:61)
+    at startTransition (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_compiled_0rpq4pf._.js:1279:31)
+    at Object.hmrRefresh (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:11799:40)
+    at <unknown> (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13967:64)
+    at startTransition (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_compiled_0rpq4pf._.js:1279:31)
+    at processMessage (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13966:44)
+    at WebSocket.handleMessage (file://C:/Users/yunje/Downloads/thevitamin_4/.next/dev/static/chunks/node_modules_next_dist_client_0fhqo1d._.js:13335:52)
+○ Compiling /visit-care ...
+⨯ TypeError: Cannot convert argument to a ByteString because the character at index 2 has a value of 48169 which is greater than 255.
+    at ignore-listed frames {
+  digest: '3890947800'
+}
+⨯ TypeError: Cannot convert argument to a ByteString because the character at index 2 has a value of 48169 which is greater than 255.
+    at ignore-listed frames {
+  digest: '3890947800'
+}
+ GET /visit-care 200 in 14.4s (next.js: 11.3s, application-code: 3.1s)
+ GET /contact 200 in 11.6s (next.js: 8.1s, application-code: 3.5s)
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:513:16)
+    at Auth (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:5344:204)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async AppRouteRouteModule.do (C:\Users\yunje\Downloads\thevitamin_4\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js:5:40115)
+ GET /api/auth/session 500 in 4.1s (next.js: 4.0s, application-code: 104ms)
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:513:16)
+    at Auth (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:5344:204)
+    at async AppRouteRouteModule.do (C:\Users\yunje\Downloads\thevitamin_4\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js:5:40115)
+ GET /api/auth/session 500 in 68ms (next.js: 40ms, application-code: 27ms)
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:513:16)
+    at Auth (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:5344:204)
+    at async AppRouteRouteModule.do (C:\Users\yunje\Downloads\thevitamin_4\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js:5:40115)
+ GET /api/auth/session 500 in 33ms (next.js: 11ms, application-code: 22ms)
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:513:16)
+    at Auth (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:5344:204)
+    at async AppRouteRouteModule.do (C:\Users\yunje\Downloads\thevitamin_4\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js:5:40115)
+ GET /api/auth/session 500 in 36ms (next.js: 13ms, application-code: 23ms)
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:513:16)
+    at Auth (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:5344:204)
+    at async AppRouteRouteModule.do (C:\Users\yunje\Downloads\thevitamin_4\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js:5:40115)
+ GET /api/auth/session 500 in 38ms (next.js: 12ms, application-code: 26ms)
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:513:16)
+    at Auth (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:5344:204)
+    at async AppRouteRouteModule.do (C:\Users\yunje\Downloads\thevitamin_4\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js:5:40115)
+ GET /api/auth/session 500 in 40ms (next.js: 16ms, application-code: 24ms)
+○ Compiling /notices ...
+⨯ TypeError: Cannot convert argument to a ByteString because the character at index 2 has a value of 48169 which is greater than 255.
+    at ignore-listed frames {
+  digest: '3890947800'
+}
+ GET /visit-care 200 in 2.1s (next.js: 233ms, application-code: 1876ms)
+ GET /notices 200 in 7.7s (next.js: 7.2s, application-code: 533ms)
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:513:16)
+    at Auth (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:5344:204)
+    at async AppRouteRouteModule.do (C:\Users\yunje\Downloads\thevitamin_4\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js:5:40115)
+ GET /api/auth/session 500 in 70ms (next.js: 45ms, application-code: 25ms)
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:513:16)
+    at Auth (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:5344:204)
+    at async AppRouteRouteModule.do (C:\Users\yunje\Downloads\thevitamin_4\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js:5:40115)
+ GET /api/auth/session 500 in 37ms (next.js: 15ms, application-code: 22ms)
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:513:16)
+    at Auth (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:5344:204)
+    at async AppRouteRouteModule.do (C:\Users\yunje\Downloads\thevitamin_4\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js:5:40115)
+ GET /api/auth/session 500 in 40ms (next.js: 12ms, application-code: 29ms)
+[browser] ClientFetchError: There was a problem with the server configuration. Check the server logs for more information.. Read more at https://errors.authjs.dev#autherror
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:513:16)
+    at Auth (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:5344:204)
+    at async AppRouteRouteModule.do (C:\Users\yunje\Downloads\thevitamin_4\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js:5:40115)
+ GET /api/auth/session 500 in 46ms (next.js: 16ms, application-code: 29ms)
+[browser] ClientFetchError: There was a problem with the server configuration. Check the server logs for more information.. Read more at https://errors.authjs.dev#autherror
+⨯ Error: supabaseUrl is required.
+    at module evaluation (lib\supabase.ts:7:37)
+    at module evaluation (app\api\notices\route.ts:3:1)
+    at Object.<anonymous> (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\app\api\notices\route.js:11:3)
+  5 | const service = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+  6 |
+> 7 | export const supabase = createClient(url, anon);
+    |                                     ^
+  8 | export const supabaseAdmin = createClient(url, service);
+  9 | {
+  page: '/api/notices'
+}
+⨯ Error: supabaseUrl is required.
+    at module evaluation (lib\supabase.ts:7:37)
+    at module evaluation (app\api\notices\route.ts:3:1)
+    at Object.<anonymous> (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\app\api\notices\route.js:11:3)
+  5 | const service = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+  6 |
+> 7 | export const supabase = createClient(url, anon);
+    |                                     ^
+  8 | export const supabaseAdmin = createClient(url, service);
+  9 | {
+  page: '/api/notices'
+}
+ GET /api/notices?pending=1 500 in 5.1s (next.js: 4.4s, application-code: 720ms)
+ GET /api/notices 500 in 5.1s (next.js: 5.0s, application-code: 71ms)
+⨯ TypeError: Cannot convert argument to a ByteString because the character at index 2 has a value of 48169 which is greater than 255.
+    at ignore-listed frames {
+  digest: '3890947800'
+}
+ GET /visit-care 200 in 616ms (next.js: 15ms, application-code: 601ms)
+⚠ Blocked cross-origin request to Next.js dev resource /_next/webpack-hmr from "127.0.0.1".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['127.0.0.1'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+⨯ TypeError: Cannot convert argument to a ByteString because the character at index 2 has a value of 48169 which is greater than 255.
+    at ignore-listed frames {
+  digest: '3890947800'
+}
+ GET /visit-care 200 in 450ms (next.js: 7ms, application-code: 444ms)
+⨯ TypeError: Cannot convert argument to a ByteString because the character at index 2 has a value of 48169 which is greater than 255.
+    at ignore-listed frames {
+  digest: '3890947800'
+}
+ GET /visit-care 200 in 727ms (next.js: 12ms, application-code: 715ms)
+⨯ TypeError: Cannot convert argument to a ByteString because the character at index 2 has a value of 48169 which is greater than 255.
+    at ignore-listed frames {
+  digest: '3890947800'
+}
+ GET /visit-care 200 in 460ms (next.js: 7ms, application-code: 452ms)
+⨯ TypeError: Cannot convert argument to a ByteString because the character at index 2 has a value of 48169 which is greater than 255.
+    at ignore-listed frames {
+  digest: '3890947800'
+}
+ GET /visit-care 200 in 483ms (next.js: 7ms, application-code: 476ms)
+⨯ TypeError: Cannot convert argument to a ByteString because the character at index 2 has a value of 48169 which is greater than 255.
+    at ignore-listed frames {
+  digest: '3890947800'
+}
+ GET /visit-care 200 in 544ms (next.js: 10ms, application-code: 534ms)
+⨯ TypeError: Cannot convert argument to a ByteString because the character at index 2 has a value of 48169 which is greater than 255.
+    at ignore-listed frames {
+  digest: '3890947800'
+}
+ GET /visit-care 200 in 438ms (next.js: 7ms, application-code: 432ms)
+ GET / 200 in 3.4s (next.js: 2.8s, application-code: 648ms)
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:513:16)
+    at Auth (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:5344:204)
+    at async AppRouteRouteModule.do (C:\Users\yunje\Downloads\thevitamin_4\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js:5:40115)
+ GET /api/auth/session 500 in 129ms (next.js: 78ms, application-code: 51ms)
+[browser] ClientFetchError: There was a problem with the server configuration. Check the server logs for more information.. Read more at https://errors.authjs.dev#autherror
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:513:16)
+    at Auth (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:5344:204)
+    at async AppRouteRouteModule.do (C:\Users\yunje\Downloads\thevitamin_4\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js:5:40115)
+ GET /api/auth/session 500 in 64ms (next.js: 14ms, application-code: 49ms)
+[browser] ClientFetchError: There was a problem with the server configuration. Check the server logs for more information.. Read more at https://errors.authjs.dev#autherror
+ GET /family-care 200 in 1660ms (next.js: 1438ms, application-code: 221ms)
+ GET /visit-care 200 in 55ms (next.js: 8ms, application-code: 47ms)
+ GET /contact 200 in 53ms (next.js: 23ms, application-code: 30ms)
+✓ Compiled in 643ms
+⚠ Fast Refresh had to perform a full reload when ./node_modules/next/dist/client/image-component.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /contact 200 in 1290ms (next.js: 315ms, application-code: 975ms)
+ GET /contact 200 in 837ms (next.js: 420ms, application-code: 417ms)
+ GET /contact 200 in 854ms (next.js: 20ms, application-code: 834ms)
+ GET /contact 200 in 357ms (next.js: 88ms, application-code: 269ms)
+ GET /contact 200 in 361ms (next.js: 11ms, application-code: 350ms)
+ GET /contact 200 in 186ms (next.js: 15ms, application-code: 172ms)
+ GET /contact 200 in 186ms (next.js: 76ms, application-code: 110ms)
+ GET /contact 200 in 382ms (next.js: 10ms, application-code: 373ms)
+✓ Compiled in 8ms
+⚠ Fast Refresh had to perform a full reload when ./node_modules/next/dist/client/image-component.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+⚠ Fast Refresh had to perform a full reload when ./node_modules/next/dist/client/image-component.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+⨯ TypeError: Cannot convert argument to a ByteString because the character at index 2 has a value of 48169 which is greater than 255.
+    at ignore-listed frames {
+  digest: '3890947800'
+}
+ GET /contact 200 in 2.0s (next.js: 548ms, application-code: 1500ms)
+ GET /contact 200 in 208ms (next.js: 70ms, application-code: 138ms)
+⨯ TypeError: Cannot convert argument to a ByteString because the character at index 2 has a value of 48169 which is greater than 255.
+    at ignore-listed frames {
+  digest: '3890947800'
+}
+ GET /contact 200 in 1945ms (next.js: 99ms, application-code: 1847ms)
+ GET /contact 200 in 823ms (next.js: 120ms, application-code: 703ms)
+ GET /contact 200 in 828ms (next.js: 12ms, application-code: 815ms)
+ GET /contact 200 in 1959ms (next.js: 17ms, application-code: 1942ms)
+ GET /contact 200 in 834ms (next.js: 553ms, application-code: 281ms)
+ GET /contact 200 in 209ms (next.js: 72ms, application-code: 137ms)
+ GET /contact 200 in 208ms (next.js: 135ms, application-code: 73ms)
+ GET /contact 200 in 212ms (next.js: 11ms, application-code: 201ms)
+ GET /contact 200 in 898ms (next.js: 11ms, application-code: 887ms)
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:513:16)
+    at Auth (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:5344:204)
+    at async AppRouteRouteModule.do (C:\Users\yunje\Downloads\thevitamin_4\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js:5:40115)
+ GET /api/auth/session 500 in 323ms (next.js: 283ms, application-code: 40ms)
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:513:16)
+    at Auth (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:5344:204)
+    at async AppRouteRouteModule.do (C:\Users\yunje\Downloads\thevitamin_4\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js:5:40115)
+ GET /api/auth/session 500 in 22ms (next.js: 8ms, application-code: 14ms)
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:513:16)
+    at Auth (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:5344:204)
+    at async AppRouteRouteModule.do (C:\Users\yunje\Downloads\thevitamin_4\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js:5:40115)
+ GET /api/auth/session 500 in 18ms (next.js: 7ms, application-code: 11ms)
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:513:16)
+    at Auth (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:5344:204)
+    at async AppRouteRouteModule.do (C:\Users\yunje\Downloads\thevitamin_4\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js:5:40115)
+ GET /api/auth/session 500 in 19ms (next.js: 6ms, application-code: 12ms)
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:513:16)
+    at Auth (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:5344:204)
+    at async AppRouteRouteModule.do (C:\Users\yunje\Downloads\thevitamin_4\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js:5:40115)
+ GET /api/auth/session 500 in 30ms (next.js: 10ms, application-code: 20ms)
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:513:16)
+    at Auth (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\chunks\node_modules_@auth_core_0nivtfl._.js:5344:204)
+    at async AppRouteRouteModule.do (C:\Users\yunje\Downloads\thevitamin_4\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js:5:40115)
+ GET /api/auth/session 500 in 26ms (next.js: 9ms, application-code: 17ms)
+[browser] ClientFetchError: There was a problem with the server configuration. Check the server logs for more information.. Read more at https://errors.authjs.dev#autherror
+[browser] ClientFetchError: There was a problem with the server configuration. Check the server logs for more information.. Read more at https://errors.authjs.dev#autherror
+[browser] ClientFetchError: There was a problem with the server configuration. Check the server logs for more information.. Read more at https://errors.authjs.dev#autherror
+ GET /notices 200 in 166ms (next.js: 115ms, application-code: 50ms)
+⨯ Error: supabaseUrl is required.
+    at module evaluation (lib\supabase.ts:7:37)
+    at module evaluation (app\api\notices\route.ts:3:1)
+    at Object.<anonymous> (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\app\api\notices\route.js:11:3)
+  5 | const service = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+  6 |
+> 7 | export const supabase = createClient(url, anon);
+    |                                     ^
+  8 | export const supabaseAdmin = createClient(url, service);
+  9 | {
+  page: '/api/notices'
+}
+⨯ Error: supabaseUrl is required.
+    at module evaluation (lib\supabase.ts:7:37)
+    at module evaluation (app\api\notices\route.ts:3:1)
+    at Object.<anonymous> (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\app\api\notices\route.js:11:3)
+  5 | const service = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+  6 |
+> 7 | export const supabase = createClient(url, anon);
+    |                                     ^
+  8 | export const supabaseAdmin = createClient(url, service);
+  9 | {
+  page: '/api/notices'
+}
+ GET /api/notices 500 in 596ms (next.js: 490ms, application-code: 106ms)
+ GET /api/notices?pending=1 500 in 596ms (next.js: 557ms, application-code: 39ms)
+⨯ Error: supabaseUrl is required.
+    at module evaluation (lib\supabase.ts:7:37)
+    at module evaluation (app\api\notices\route.ts:3:1)
+    at Object.<anonymous> (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\app\api\notices\route.js:11:3)
+  5 | const service = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+  6 |
+> 7 | export const supabase = createClient(url, anon);
+    |                                     ^
+  8 | export const supabaseAdmin = createClient(url, service);
+  9 | {
+  page: '/api/notices'
+}
+⨯ Error: supabaseUrl is required.
+    at module evaluation (lib\supabase.ts:7:37)
+    at module evaluation (app\api\notices\route.ts:3:1)
+    at Object.<anonymous> (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\app\api\notices\route.js:11:3)
+  5 | const service = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+  6 |
+> 7 | export const supabase = createClient(url, anon);
+    |                                     ^
+  8 | export const supabaseAdmin = createClient(url, service);
+  9 | {
+  page: '/api/notices'
+}
+ GET /api/notices 500 in 240ms (next.js: 186ms, application-code: 54ms)
+ GET /api/notices?pending=1 500 in 239ms (next.js: 212ms, application-code: 26ms)
+[browser] [tiptap warn]: Duplicate extension names found: ['underline']. This can lead to issues.
+⨯ Error: supabaseUrl is required.
+    at module evaluation (lib\supabase.ts:7:37)
+    at module evaluation (app\api\notices\route.ts:3:1)
+    at Object.<anonymous> (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\app\api\notices\route.js:11:3)
+  5 | const service = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+  6 |
+> 7 | export const supabase = createClient(url, anon);
+    |                                     ^
+  8 | export const supabaseAdmin = createClient(url, service);
+  9 | {
+  page: '/api/upload'
+}
+ POST /api/upload 500 in 417ms (next.js: 402ms, application-code: 15ms)
+⨯ Error: supabaseUrl is required.
+    at module evaluation (lib\supabase.ts:7:37)
+    at module evaluation (app\api\notices\route.ts:3:1)
+    at Object.<anonymous> (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\app\api\notices\route.js:11:3)
+  5 | const service = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+  6 |
+> 7 | export const supabase = createClient(url, anon);
+    |                                     ^
+  8 | export const supabaseAdmin = createClient(url, service);
+  9 | {
+  page: '/api/notices'
+}
+ POST /api/notices 500 in 70ms (next.js: 55ms, application-code: 15ms)
+[browser] [tiptap warn]: Duplicate extension names found: ['underline']. This can lead to issues.
+⨯ Error: supabaseUrl is required.
+    at module evaluation (lib\supabase.ts:7:37)
+    at module evaluation (app\api\notices\route.ts:3:1)
+    at Object.<anonymous> (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\app\api\notices\route.js:11:3)
+  5 | const service = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+  6 |
+> 7 | export const supabase = createClient(url, anon);
+    |                                     ^
+  8 | export const supabaseAdmin = createClient(url, service);
+  9 | {
+  page: '/api/notices'
+}
+ POST /api/notices 500 in 77ms (next.js: 62ms, application-code: 14ms)
+⨯ Error: supabaseUrl is required.
+    at module evaluation (lib\supabase.ts:7:37)
+    at module evaluation (app\api\notices\route.ts:3:1)
+    at Object.<anonymous> (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\app\api\notices\route.js:11:3)
+  5 | const service = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+  6 |
+> 7 | export const supabase = createClient(url, anon);
+    |                                     ^
+  8 | export const supabaseAdmin = createClient(url, service);
+  9 | {
+  page: '/api/notices'
+}
+ POST /api/notices 500 in 67ms (next.js: 55ms, application-code: 12ms)
+⨯ Error: supabaseUrl is required.
+    at module evaluation (lib\supabase.ts:7:37)
+    at module evaluation (app\api\notices\route.ts:3:1)
+    at Object.<anonymous> (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\app\api\notices\route.js:11:3)
+  5 | const service = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+  6 |
+> 7 | export const supabase = createClient(url, anon);
+    |                                     ^
+  8 | export const supabaseAdmin = createClient(url, service);
+  9 | {
+  page: '/api/notices'
+}
+ POST /api/notices 500 in 103ms (next.js: 74ms, application-code: 28ms)
+⨯ Error: supabaseUrl is required.
+    at module evaluation (lib\supabase.ts:7:37)
+    at module evaluation (app\api\notices\route.ts:3:1)
+    at Object.<anonymous> (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\app\api\notices\route.js:11:3)
+  5 | const service = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+  6 |
+> 7 | export const supabase = createClient(url, anon);
+    |                                     ^
+  8 | export const supabaseAdmin = createClient(url, service);
+  9 | {
+  page: '/api/notices'
+}
+ POST /api/notices 500 in 65ms (next.js: 51ms, application-code: 13ms)
+⨯ Error: supabaseUrl is required.
+    at module evaluation (lib\supabase.ts:7:37)
+    at module evaluation (app\api\notices\route.ts:3:1)
+    at Object.<anonymous> (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\app\api\notices\route.js:11:3)
+  5 | const service = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+  6 |
+> 7 | export const supabase = createClient(url, anon);
+    |                                     ^
+  8 | export const supabaseAdmin = createClient(url, service);
+  9 | {
+  page: '/api/notices'
+}
+ POST /api/notices 500 in 65ms (next.js: 52ms, application-code: 13ms)
+⨯ Error: supabaseUrl is required.
+    at module evaluation (lib\supabase.ts:7:37)
+    at module evaluation (app\api\notices\route.ts:3:1)
+    at Object.<anonymous> (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\app\api\notices\route.js:11:3)
+  5 | const service = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+  6 |
+> 7 | export const supabase = createClient(url, anon);
+    |                                     ^
+  8 | export const supabaseAdmin = createClient(url, service);
+  9 | {
+  page: '/api/notices'
+}
+ POST /api/notices 500 in 67ms (next.js: 53ms, application-code: 14ms)
+⨯ Error: supabaseUrl is required.
+    at module evaluation (lib\supabase.ts:7:37)
+    at module evaluation (app\api\notices\route.ts:3:1)
+    at Object.<anonymous> (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\app\api\notices\route.js:11:3)
+  5 | const service = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+  6 |
+> 7 | export const supabase = createClient(url, anon);
+    |                                     ^
+  8 | export const supabaseAdmin = createClient(url, service);
+  9 | {
+  page: '/api/notices'
+}
+ POST /api/notices 500 in 75ms (next.js: 52ms, application-code: 23ms)
+⨯ Error: supabaseUrl is required.
+    at module evaluation (lib\supabase.ts:7:37)
+    at module evaluation (app\api\notices\route.ts:3:1)
+    at Object.<anonymous> (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\app\api\notices\route.js:11:3)
+  5 | const service = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+  6 |
+> 7 | export const supabase = createClient(url, anon);
+    |                                     ^
+  8 | export const supabaseAdmin = createClient(url, service);
+  9 | {
+  page: '/api/notices'
+}
+ POST /api/notices 500 in 62ms (next.js: 48ms, application-code: 14ms)
+⨯ Error: supabaseUrl is required.
+    at module evaluation (lib\supabase.ts:7:37)
+    at module evaluation (app\api\notices\route.ts:3:1)
+    at Object.<anonymous> (C:\Users\yunje\Downloads\thevitamin_4\.next\dev\server\app\api\notices\route.js:11:3)
+  5 | const service = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+  6 |
+> 7 | export const supabase = createClient(url, anon);
+    |                                     ^
+  8 | export const supabaseAdmin = createClient(url, service);
+  9 | {
+  page: '/api/notices'
+}
+ POST /api/notices 500 in 68ms (next.js: 53ms, application-code: 15ms)
+[browser] [tiptap warn]: Duplicate extension names found: ['underline']. This can lead to issues.
+[browser] [tiptap warn]: Duplicate extension names found: ['underline']. This can lead to issues.
